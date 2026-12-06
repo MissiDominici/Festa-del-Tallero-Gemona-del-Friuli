@@ -381,7 +381,7 @@
                 >Centro Storico</span
               >
               <span class="block text-xs text-gray-300 mt-0.5"
-                >Via Bini, Piazza del Ferro, Duomo</span
+                >Via Bini, Piazza del Municipio, Duomo</span
               >
             </div>
           </div>
@@ -551,12 +551,12 @@
                 class="w-full h-auto block select-none"
               />
 
-              <!-- 1. Piazza del Ferro (in basso a sinistra, accanto al Castello) -->
+              <!-- 1. Piazza del Municipio (in basso a sinistra, accanto al Castello) -->
               <button
                 type="button"
-                onclick="selectMapPoint('piazza_ferro')"
-                style="top: 78%; left: 8%"
-                title="Piazza del Ferro"
+                onclick="selectMapPoint('piazza_municipio')"
+                style="top: 34%; left: 14.5%"
+                title="Piazza del Municipio"
                 class="map-marker absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-crimson text-white font-bold text-xs border-2 border-white shadow-lg flex items-center justify-center hover:scale-110 transition cursor-pointer"
               >
                 1
@@ -691,7 +691,6 @@
 
           <!-- Scheda Dettaglio Punto Selezionato (5 colonne su desktop) -->
           <div
-            id="map-detail-card"
             class="lg:col-span-5 bg-parchment rounded-2xl border border-parchment-dark p-6 sm:p-8 flex flex-col justify-between"
           >
             <div id="map-detail-card">
@@ -1213,29 +1212,23 @@
       // 2. DATI PUNTI MAPPA INTERATTIVA
       // -------------------------------------------------------------------
       const mapPointsData = {
-        piazza_ferro: {
+        piazza_municipio: {
           badge: "Punto 1 • Cuore dell'Evento",
-          title: "Piazza del Ferro",
+          title: "Piazza del Municipio",
           description:
             "Il salotto storico di Gemona. Qui si svolgono la cerimonia solenne della consegna del Tallero, le esibizioni degli sbandieratori e gli spettacoli serali.",
-          highlights: [
-            "Cerimonia del Tallero",
-            "Sbandieratori e Fuoco",
-            "Area Spettacoli Principale",
-          ],
+          highlights: ["Cerimonia del Tallero", "Area Spettacoli Principale"],
+
           mapsUrl:
-            "https://www.google.com/maps/search/?api=1&query=Piazza+del+Ferro+Gemona+del+Friuli",
+            "https://www.google.com/maps/place/Comune+di+Gemona+del+Friuli/@46.2772254,13.1393661,143m/data=!3m1!1e3!4m15!1m8!3m7!1s0x477a3b39d9997b45:0x7a4461b25db46475!2sComune+di+Gemona+del+Friuli!8m2!3d46.2772254!4d13.1400098!10e1!16s%2Fg%2F11b6hqxsg8!3m5!1s0x477a3b39d9997b45:0x7a4461b25db46475!8m2!3d46.2772254!4d13.1400098!16s%2Fg%2F11b6hqxsg8?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D",
         },
         castello: {
           badge: "Punto 2 • Area Storica & Giochi",
           title: "Colle del Castello",
           description:
-            "La parte più alta e suggestiva della città, con vista panoramica sulla valle del Tagliamento. Ospita l'accampamento medievale e il tiro con l'arco.",
-          highlights: [
-            "Accampamento d'arme",
-            "Torneo di tiro con l'arco",
-            "Vista panoramica",
-          ],
+            "La parte più alta e suggestiva della città, con vista panoramica sulla valle del Tagliamento.",
+          highlights: ["Vista panoramica"],
+
           mapsUrl:
             "https://www.google.com/maps/search/?api=1&query=Castello+di+Gemona+del+Friuli",
         },
@@ -1282,7 +1275,7 @@
           badge: "Logistica • Sosta Auto",
           title: "Aree Parcheggio Consigliate",
           description:
-            "Aree di sosta consigliate a ridosso del centro storico (zona Via Dante, Piazzale Chiavris e area Stazione) per raggiungere comodamente la festa a piedi.",
+            "Aree di sosta consigliate a ridosso del centro storico (zona Via Dante, Piazza Antonio Comelli e area Stazione) per raggiungere comodamente la festa a piedi.",
           highlights: [
             "Sosta gratuita / disco orario",
             "Accesso pedonale al centro",
